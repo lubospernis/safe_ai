@@ -4,5 +4,7 @@
   "sk": "https://lubospernis.github.io/safe_ai/report_q40_sk.html",
   "report_json_en": "https://lubospernis.github.io/safe_ai/report_payload_q40.json",
   "report_json_sk": "https://lubospernis.github.io/safe_ai/report_payload_q40_sk.json",
-  "last_updated": "2026-11-01"
+  "last_updated": "2026-12-02",
+  "next_release": "2027-02-01",
+  "next_release_note": "Q4 2026"
 }
